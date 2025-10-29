@@ -1,0 +1,97 @@
+susan
+log4j:WARN No appenders could be found for logger (org.apache.hadoop.metrics2.lib.MutableMetricsFactory).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Connected to HDFS: hdfs://localhost:9000
+✅ 已连接到 HDFS！
+按回车继续...
+📂 上传文件到 HDFS...
+file existed:上传.txt
+append to the end of this file?
+y
+successfully appended
+✅ 上传完成！
+按回车继续...
+📥 从 HDFS 下载文件到本地...
+successfully downloaded to :/home/susan/merge(1).txt
+✅ 下载完成！
+按回车继续...
+🖨 输出 HDFS 文件内容:
+File content(file2.txt):
+测试输出file2
+按回车继续...
+ℹ️ 文件信息:
+路径: hdfs://localhost:9000/user/susan/file2.txt
+类型: 文件
+权限: rw-r--r--
+大小: 17 B
+修改时间: 2025-10-30 01:26
+所有者: susan
+按回车继续...
+📁 扫描目录:
+扫描目录: /user/susan
+==================================
+F rw-r--r--      54B 10-30 01:29 上传.txt
+F rw-r--r--      17B 10-30 01:26 file2.txt
+F rw-r--r--      18B 10-30 01:24 merge.txt
+按回车继续...
+🧾 创建带内容文件...
+创建目录: /user/susan/newdir
+创建文件成功: /user/susan/newdir/content_file.txt
+扫描目录: /user/susan/newdir
+==================================
+F rw-r--r--      32B 10-30 01:29 content_file.txt
+按回车继续...
+🗑 删除文件...
+删除文件成功: /user/susan/newdir/content_file.txt
+扫描目录: /user/susan/newdir
+==================================
+按回车继续...
+📂 创建多级目录...
+创建目录成功: /user/susan/project/data/input
+创建目录成功: /user/susan/project/data/output
+扫描目录: /user/susan/project
+==================================
+D rwxr-xr-x        - 10-30 01:29 data
+  D rwxr-xr-x        - 10-30 01:29 input
+  D rwxr-xr-x        - 10-30 01:29 output
+按回车继续...
+🗑 删除目录...
+目录不为空: /user/susan/project/data
+是否强制删除? (y/n): y
+删除目录成功: /user/susan/project/data
+扫描目录: /user/susan/project
+==================================
+按回车继续...
+🧩 向文件追加内容...
+创建文件并写入: test.txt
+已追加到结尾: test.txt
+File content(test.txt):
+开头内容
+结尾内容
+按回车继续...
+🗑 删除文件 test.txt...
+删除成功: test.txt
+按回车继续...
+🗑 删除非空目录 /user/susan/test_dir...
+目录不存在: /user/susan/test_dir
+按回车继续...
+🚚 移动文件...
+创建文件并写入: source_file.txt
+路径: hdfs://localhost:9000/user/susan/source_file.txt
+类型: 文件
+权限: rw-r--r--
+大小: 19 B
+修改时间: 2025-10-30 01:29
+所有者: susan
+移动成功: source_file.txt -> moved_file.txt
+路径: hdfs://localhost:9000/user/susan/moved_file.txt
+类型: 文件
+权限: rw-r--r--
+大小: 19 B
+修改时间: 2025-10-30 01:29
+所有者: susan
+文件不存在: source_file.txt
+按回车继续...
+HDFS connection closed.
+✅ 所有测试完成，已断开 HDFS 连接。
