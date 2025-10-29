@@ -1,0 +1,20 @@
+# Eclipse
+.settings/
+bin/
+*.class
+*.log
+
+# Hadoop 本地库
+lib/
+
+# macOS/Linux 临时文件
+*.swp
+*~
+
+# Windows 临时文件
+Thumbs.db
+.DS_Store
+
+# Maven / Gradle
+target/
+.idea/
